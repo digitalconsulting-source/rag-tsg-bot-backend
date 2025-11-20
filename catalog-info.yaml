@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "rag-tsg-bot-backend"
+  description: "rag-tsg-bot-backend"
+  annotations:
+    # github.com/project-slug: digitalconsulting-source/rag-tsg-bot-backend
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: service
+  lifecycle: experimental
+  owner: "user:default/chandroo"
